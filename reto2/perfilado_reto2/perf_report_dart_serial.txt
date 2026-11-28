@@ -1,0 +1,45 @@
+    79.10%  pi_mc_g  libc.so.6             [.] __random
+            |
+            ---__random
+               |          
+               |--76.93%--rand
+               |          dart_serial (inlined)
+               |          main
+               |          __libc_start_call_main
+               |          call_init (inlined)
+               |          __libc_start_main_impl (inlined)
+               |          _start
+               |          
+                --2.18%--dart_serial (inlined)
+                          main
+                          __libc_start_call_main
+                          call_init (inlined)
+                          __libc_start_main_impl (inlined)
+                          _start
+     7.27%  pi_mc_g  libc.so.6             [.] __random_r
+            |
+            ---__random_r
+               rand
+               dart_serial (inlined)
+               main
+               __libc_start_call_main
+               call_init (inlined)
+               __libc_start_main_impl (inlined)
+               _start
+     5.12%  pi_mc_g  pi_mc_g               [.] main
+            |          
+            |--3.57%--dart_serial (inlined)
+            |          main
+            |          __libc_start_call_main
+            |          call_init (inlined)
+            |          __libc_start_main_impl (inlined)
+            |          _start
+            |          
+             --1.55%--rand@plt
+                       __libc_start_call_main
+                       call_init (inlined)
+                       __libc_start_main_impl (inlined)
+                       _start
+     3.20%  pi_mc_g  libc.so.6             [.] rand
+            |          
+            |--1.50%--dart_serial (inlined)

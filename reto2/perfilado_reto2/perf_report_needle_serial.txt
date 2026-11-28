@@ -1,0 +1,45 @@
+    63.65%  pi_mc_g  libc.so.6         [.] __random
+            |
+            ---__random
+               |          
+               |--60.75%--rand
+               |          needle_serial (inlined)
+               |          main
+               |          __libc_start_call_main
+               |          call_init (inlined)
+               |          __libc_start_main_impl (inlined)
+               |          _start
+               |          
+                --2.90%--needle_serial (inlined)
+                          main
+                          __libc_start_call_main
+                          call_init (inlined)
+                          __libc_start_main_impl (inlined)
+                          _start
+    15.51%  pi_mc_g  libm.so.6         [.] __sin_fma
+            |          
+            |--5.91%--__sin_fma
+            |          |          
+            |           --5.75%--needle_serial (inlined)
+            |                     main
+            |                     __libc_start_call_main
+            |                     call_init (inlined)
+            |                     __libc_start_main_impl (inlined)
+            |                     _start
+            |          
+            |--3.95%--do_sin (inlined)
+            |          __sin_fma
+            |          needle_serial (inlined)
+            |          main
+            |          __libc_start_call_main
+            |          call_init (inlined)
+            |          __libc_start_main_impl (inlined)
+            |          _start
+            |          
+            |--3.03%--do_cos (inlined)
+            |          __sin_fma
+            |          needle_serial (inlined)
+            |          main
+            |          __libc_start_call_main
+            |          call_init (inlined)
+            |          __libc_start_main_impl (inlined)

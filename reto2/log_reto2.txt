@@ -1,0 +1,9 @@
+[12:48:38] E1: variantes, N=20000000
+[12:53:22] E2: escalamiento, N=1000000000
+[13:01:44] E3: tamanos de N
+[13:07:50] E4: false sharing, N=200000000
+[13:09:01] E5: memoria
+[13:09:20] E6: schedule y bloque, N=100000000
+[13:09:24] E7: convergencia del error
+[13:09:28] E8: banderas, N=100000000
+[13:11:56] TERMINADO. Filas: 1355. Tiempo total: 23 minutos.

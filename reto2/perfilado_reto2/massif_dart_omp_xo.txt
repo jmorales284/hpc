@@ -1,0 +1,140 @@
+--------------------------------------------------------------------------------
+Command:            ./pi_mc_g -a dart -v omp_xo -n 2e6 -t 1 -s 1
+Massif arguments:   --massif-out-file=perfilado_reto2/massif_dart_omp_xo.out
+ms_print arguments: perfilado_reto2/massif_dart_omp_xo.out
+--------------------------------------------------------------------------------
+
+
+    KB
+4.555^                                                                       #
+     |                                                                       #
+     |                                                                       #
+     |                                                                       #
+     |                                                                       #
+     |                                                                       #
+     |                                                                       #
+     |                                                                       #
+     |                                                                       #
+     |                                                                       #
+     |                                                                       #
+     |:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::#
+     |:                                                                      #
+     |:                                                                      #
+     |:                                                                      #
+     |:                                                                      #
+     |:                                                                      #
+     |:                                                                      #
+     |:                                                                      #
+     |:                                                                      #
+   0 +----------------------------------------------------------------------->Mi
+     0                                                                   72.76
+
+Number of snapshots: 11
+ Detailed snapshots: [6, 9 (peak)]
+
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  0              0                0                0             0            0
+  1        252,295               24                8            16            0
+  2        257,222              128              104            24            0
+  3        274,592              360              328            32            0
+  4        276,173              560              520            40            0
+  5        277,087            2,184            2,096            88            0
+  6     76,280,470            2,184            2,096            88            0
+95.97% (2,096B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->72.16% (1,576B) 0x495F550: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+| ->72.16% (1,576B) 0x4973822: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+|   ->72.16% (1,576B) 0x496995A: GOMP_parallel (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+|     ->72.16% (1,576B) 0x10B108: dart_xo (pi_mc.c:241)
+|       ->72.16% (1,576B) 0x10B108: main (pi_mc.c:611)
+|         
+->19.41% (424B) 0x495F4A4: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+| ->10.26% (224B) 0x4975626: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+| | ->10.26% (224B) 0x4963084: omp_set_num_threads (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+| |   ->10.26% (224B) 0x10A693: main (pi_mc.c:599)
+| |     
+| ->08.79% (192B) 0x49739A3: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+| | ->08.79% (192B) 0x496995A: GOMP_parallel (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+| |   ->08.79% (192B) 0x10B108: dart_xo (pi_mc.c:241)
+| |     ->08.79% (192B) 0x10B108: main (pi_mc.c:611)
+| |       
+| ->00.37% (8B) in 1+ places, all below ms_print's threshold (01.00%)
+| 
+->04.40% (96B) 0x495F4DC: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+  ->04.40% (96B) 0x495DBA0: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+    ->04.40% (96B) 0x495DC77: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+      ->04.40% (96B) 0x400571E: call_init.part.0 (dl-init.c:74)
+        ->04.40% (96B) 0x4005823: call_init (dl-init.c:120)
+          ->04.40% (96B) 0x4005823: _dl_init (dl-init.c:121)
+            ->04.40% (96B) 0x401F59F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+              ->04.40% (96B) 0xA: ???
+                ->04.40% (96B) 0x1FFF000002: ???
+                  ->04.40% (96B) 0x1FFF00000C: ???
+                    ->04.40% (96B) 0x1FFF00000F: ???
+                      ->04.40% (96B) 0x1FFF000014: ???
+                        ->04.40% (96B) 0x1FFF000017: ???
+                          ->04.40% (96B) 0x1FFF00001E: ???
+                            ->04.40% (96B) 0x1FFF000021: ???
+                              ->04.40% (96B) 0x1FFF000025: ???
+                                ->04.40% (96B) 0x1FFF000028: ???
+                                  ->04.40% (96B) 0x1FFF00002A: ???
+                                    ->04.40% (96B) 0x1FFF00002D: ???
+                                      
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  7     76,280,470              560              520            40            0
+  8     76,288,137            4,664            4,616            48            0
+  9     76,292,973            4,664            4,616            48            0
+98.97% (4,616B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->87.82% (4,096B) 0x4A2C294: _IO_file_doallocate (filedoalloc.c:101)
+| ->87.82% (4,096B) 0x4A3C603: _IO_doallocbuf (genops.c:347)
+|   ->87.82% (4,096B) 0x4A3A06F: _IO_file_overflow@@GLIBC_2.2.5 (fileops.c:745)
+|     ->87.82% (4,096B) 0x4A3AB8E: _IO_new_file_xsputn (fileops.c:1244)
+|       ->87.82% (4,096B) 0x4A3AB8E: _IO_file_xsputn@@GLIBC_2.2.5 (fileops.c:1197)
+|         ->87.82% (4,096B) 0x4A07CC8: __printf_buffer_flush_to_file (printf_buffer_to_file.c:59)
+|           ->87.82% (4,096B) 0x4A07CC8: __printf_buffer_to_file_done (printf_buffer_to_file.c:120)
+|             ->87.82% (4,096B) 0x4A12742: __vfprintf_internal (vfprintf-internal.c:1545)
+|               ->87.82% (4,096B) 0x4ADEC9C: __printf_chk (printf_chk.c:33)
+|                 ->87.82% (4,096B) 0x10A7F4: printf (stdio2.h:86)
+|                   ->87.82% (4,096B) 0x10A7F4: main (pi_mc.c:625)
+|                     
+->09.09% (424B) 0x495F4A4: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+| ->04.80% (224B) 0x4975626: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+| | ->04.80% (224B) 0x4963084: omp_set_num_threads (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+| |   ->04.80% (224B) 0x10A693: main (pi_mc.c:599)
+| |     
+| ->04.12% (192B) 0x49739A3: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+| | ->04.12% (192B) 0x496995A: GOMP_parallel (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+| |   ->04.12% (192B) 0x10B108: dart_xo (pi_mc.c:241)
+| |     ->04.12% (192B) 0x10B108: main (pi_mc.c:611)
+| |       
+| ->00.17% (8B) in 1+ places, all below ms_print's threshold (01.00%)
+| 
+->02.06% (96B) 0x495F4DC: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+| ->02.06% (96B) 0x495DBA0: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+|   ->02.06% (96B) 0x495DC77: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+|     ->02.06% (96B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|       ->02.06% (96B) 0x4005823: call_init (dl-init.c:120)
+|         ->02.06% (96B) 0x4005823: _dl_init (dl-init.c:121)
+|           ->02.06% (96B) 0x401F59F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|             ->02.06% (96B) 0xA: ???
+|               ->02.06% (96B) 0x1FFF000002: ???
+|                 ->02.06% (96B) 0x1FFF00000C: ???
+|                   ->02.06% (96B) 0x1FFF00000F: ???
+|                     ->02.06% (96B) 0x1FFF000014: ???
+|                       ->02.06% (96B) 0x1FFF000017: ???
+|                         ->02.06% (96B) 0x1FFF00001E: ???
+|                           ->02.06% (96B) 0x1FFF000021: ???
+|                             ->02.06% (96B) 0x1FFF000025: ???
+|                               ->02.06% (96B) 0x1FFF000028: ???
+|                                 ->02.06% (96B) 0x1FFF00002A: ???
+|                                   ->02.06% (96B) 0x1FFF00002D: ???
+|                                     
+->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 10     76,292,973              560              520            40            0

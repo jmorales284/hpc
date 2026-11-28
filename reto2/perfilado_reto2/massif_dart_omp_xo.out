@@ -1,0 +1,166 @@
+desc: --massif-out-file=perfilado_reto2/massif_dart_omp_xo.out
+cmd: ./pi_mc_g -a dart -v omp_xo -n 2e6 -t 1 -s 1
+time_unit: i
+#-----------
+snapshot=0
+#-----------
+time=0
+mem_heap_B=0
+mem_heap_extra_B=0
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=1
+#-----------
+time=252295
+mem_heap_B=8
+mem_heap_extra_B=16
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=2
+#-----------
+time=257222
+mem_heap_B=104
+mem_heap_extra_B=24
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=3
+#-----------
+time=274592
+mem_heap_B=328
+mem_heap_extra_B=32
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=4
+#-----------
+time=276173
+mem_heap_B=520
+mem_heap_extra_B=40
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=5
+#-----------
+time=277087
+mem_heap_B=2096
+mem_heap_extra_B=88
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=6
+#-----------
+time=76280470
+mem_heap_B=2096
+mem_heap_extra_B=88
+mem_stacks_B=0
+heap_tree=detailed
+n3: 2096 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 1576 0x495F550: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+  n1: 1576 0x4973822: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+   n1: 1576 0x496995A: GOMP_parallel (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+    n1: 1576 0x10B108: dart_xo (pi_mc.c:241)
+     n0: 1576 0x10B108: main (pi_mc.c:611)
+ n3: 424 0x495F4A4: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+  n1: 224 0x4975626: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+   n1: 224 0x4963084: omp_set_num_threads (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+    n0: 224 0x10A693: main (pi_mc.c:599)
+  n1: 192 0x49739A3: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+   n1: 192 0x496995A: GOMP_parallel (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+    n1: 192 0x10B108: dart_xo (pi_mc.c:241)
+     n0: 192 0x10B108: main (pi_mc.c:611)
+  n0: 8 in 1 place, below massif's threshold (1.00%)
+ n1: 96 0x495F4DC: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+  n1: 96 0x495DBA0: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+   n1: 96 0x495DC77: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+    n1: 96 0x400571E: call_init.part.0 (dl-init.c:74)
+     n1: 96 0x4005823: call_init (dl-init.c:120)
+      n1: 96 0x4005823: _dl_init (dl-init.c:121)
+       n1: 96 0x401F59F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+        n1: 96 0xA: ???
+         n1: 96 0x1FFF000002: ???
+          n1: 96 0x1FFF00000C: ???
+           n1: 96 0x1FFF00000F: ???
+            n1: 96 0x1FFF000014: ???
+             n1: 96 0x1FFF000017: ???
+              n1: 96 0x1FFF00001E: ???
+               n1: 96 0x1FFF000021: ???
+                n1: 96 0x1FFF000025: ???
+                 n1: 96 0x1FFF000028: ???
+                  n1: 96 0x1FFF00002A: ???
+                   n0: 96 0x1FFF00002D: ???
+#-----------
+snapshot=7
+#-----------
+time=76280470
+mem_heap_B=520
+mem_heap_extra_B=40
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=8
+#-----------
+time=76288137
+mem_heap_B=4616
+mem_heap_extra_B=48
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=9
+#-----------
+time=76292973
+mem_heap_B=4616
+mem_heap_extra_B=48
+mem_stacks_B=0
+heap_tree=peak
+n4: 4616 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 4096 0x4A2C294: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 4096 0x4A3C603: _IO_doallocbuf (genops.c:347)
+   n1: 4096 0x4A3A06F: _IO_file_overflow@@GLIBC_2.2.5 (fileops.c:745)
+    n1: 4096 0x4A3AB8E: _IO_new_file_xsputn (fileops.c:1244)
+     n1: 4096 0x4A3AB8E: _IO_file_xsputn@@GLIBC_2.2.5 (fileops.c:1197)
+      n1: 4096 0x4A07CC8: __printf_buffer_flush_to_file (printf_buffer_to_file.c:59)
+       n1: 4096 0x4A07CC8: __printf_buffer_to_file_done (printf_buffer_to_file.c:120)
+        n1: 4096 0x4A12742: __vfprintf_internal (vfprintf-internal.c:1545)
+         n1: 4096 0x4ADEC9C: __printf_chk (printf_chk.c:33)
+          n1: 4096 0x10A7F4: printf (stdio2.h:86)
+           n0: 4096 0x10A7F4: main (pi_mc.c:625)
+ n3: 424 0x495F4A4: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+  n1: 224 0x4975626: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+   n1: 224 0x4963084: omp_set_num_threads (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+    n0: 224 0x10A693: main (pi_mc.c:599)
+  n1: 192 0x49739A3: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+   n1: 192 0x496995A: GOMP_parallel (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+    n1: 192 0x10B108: dart_xo (pi_mc.c:241)
+     n0: 192 0x10B108: main (pi_mc.c:611)
+  n0: 8 in 1 place, below massif's threshold (1.00%)
+ n1: 96 0x495F4DC: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+  n1: 96 0x495DBA0: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+   n1: 96 0x495DC77: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+    n1: 96 0x400571E: call_init.part.0 (dl-init.c:74)
+     n1: 96 0x4005823: call_init (dl-init.c:120)
+      n1: 96 0x4005823: _dl_init (dl-init.c:121)
+       n1: 96 0x401F59F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+        n1: 96 0xA: ???
+         n1: 96 0x1FFF000002: ???
+          n1: 96 0x1FFF00000C: ???
+           n1: 96 0x1FFF00000F: ???
+            n1: 96 0x1FFF000014: ???
+             n1: 96 0x1FFF000017: ???
+              n1: 96 0x1FFF00001E: ???
+               n1: 96 0x1FFF000021: ???
+                n1: 96 0x1FFF000025: ???
+                 n1: 96 0x1FFF000028: ???
+                  n1: 96 0x1FFF00002A: ???
+                   n0: 96 0x1FFF00002D: ???
+ n0: 0 in 1 place, below massif's threshold (1.00%)
+#-----------
+snapshot=10
+#-----------
+time=76292973
+mem_heap_B=520
+mem_heap_extra_B=40
+mem_stacks_B=0
+heap_tree=empty

@@ -1,0 +1,12 @@
+==28358== 288 bytes in 1 blocks are possibly lost in loss record 6 of 7
+==28358==    at 0x484D953: calloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==28358==    by 0x40145AB: calloc (rtld-malloc.h:44)
+==28358==    by 0x40145AB: allocate_dtv (dl-tls.c:370)
+==28358==    by 0x40145AB: _dl_allocate_tls (dl-tls.c:629)
+==28358==    by 0x4A4D6F6: allocate_stack (allocatestack.c:429)
+==28358==    by 0x4A4D6F6: pthread_create@@GLIBC_2.34 (pthread_create.c:655)
+==28358==    by 0x497CE1E: ??? (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+==28358==    by 0x4972971: GOMP_parallel (in /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0)
+==28358==    by 0x10B108: dart_xo (pi_mc.c:241)
+==28358==    by 0x10B108: main (pi_mc.c:611)
+==28358== 

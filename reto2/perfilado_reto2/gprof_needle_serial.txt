@@ -1,0 +1,33 @@
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  ms/call  ms/call  name    
+ 66.67      0.02     0.02        1    20.00    20.00  needle_serial
+ 33.33      0.03     0.01                             _init
+  0.00      0.03     0.00        2     0.00     0.00  ahora
+
+			Call graph
+
+
+granularity: each sample hit covers 4 byte(s) for 33.33% of 0.03 seconds
+
+index % time    self  children    called     name
+                0.02    0.00       1/1           main [2]
+[1]     66.7    0.02    0.00       1         needle_serial [1]
+-----------------------------------------------
+                                                 <spontaneous>
+[2]     66.7    0.00    0.02                 main [2]
+                0.02    0.00       1/1           needle_serial [1]
+                0.00    0.00       2/2           ahora [4]
+-----------------------------------------------
+                                                 <spontaneous>
+[3]     33.3    0.01    0.00                 _init [3]
+-----------------------------------------------
+                0.00    0.00       2/2           main [2]
+[4]      0.0    0.00    0.00       2         ahora [4]
+-----------------------------------------------
+
+Index by function name
+
+   [3] _init                   [4] ahora (pi_mc.c)         [1] needle_serial (pi_mc.c)

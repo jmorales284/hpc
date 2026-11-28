@@ -1,0 +1,45 @@
+    17.06%  pi_mc_g  libc.so.6             [.] __random
+            |          
+             --16.89%--__random
+                       |          
+                        --16.74%--rand
+                                  dart_critical._omp_fn.0
+                                  |          
+                                  |--12.71%--0x735a0594279f
+                                  |          start_thread
+                                  |          __clone3 (inlined)
+                                  |          
+                                   --4.03%--gomp_icv (inlined)
+                                             GOMP_parallel_end (inlined)
+                                             GOMP_parallel
+                                             dart_critical (inlined)
+                                             main
+                                             __libc_start_call_main
+                                             call_init (inlined)
+                                             __libc_start_main_impl (inlined)
+                                             _start
+    10.25%  pi_mc_g  [unknown]             [k] 0xffffffff9649b26f
+            |
+            ---0xffffffff9649b271
+               0xffffffff9649af4f
+               |          
+               |--9.30%--0xffffffff951e7453
+               |          0xffffffff951e87c8
+               |          0xffffffff951f2baf
+               |          0xffffffff951f2ecb
+               |          0xffffffff952ef78d
+               |          0xffffffff952ebfae
+               |          0xffffffff952ec7e9
+               |          0xffffffff9508f6d8
+               |          0xffffffff96481b29
+               |          0xffffffff94e0012b
+               |          __lll_lock_wake_private
+               |          rand
+               |          dart_critical._omp_fn.0
+               |          |          
+               |          |--6.91%--0x735a0594279f
+               |          |          start_thread
+               |          |          __clone3 (inlined)
+               |          |          
+               |           --2.40%--gomp_icv (inlined)
+               |                     GOMP_parallel_end (inlined)
