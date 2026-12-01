@@ -1,0 +1,11 @@
+algoritmo,tecnica,reto2_omp_ns,reto3_mpi_ns,reto2_speedup_vs_libro,reto3_speedup_vs_libro
+dart,serial (libro),26.76,35.1247,1.0,1.0
+dart,serial_opt,2.31,3.352,11.5844,10.4789
+dart,"rand(), 4 en paralelo",150.56,8.7822,0.1777,3.9995
+dart,"xoshiro, 4",0.67,0.8391,39.9403,41.8613
+dart,"SIMD -O3, 4",0.09,0.1082,297.3333,324.6786
+needle,serial (libro),31.33,43.0204,1.0,1.0
+needle,serial_opt,3.83,5.1947,8.1802,8.2815
+needle,"rand(), 4 en paralelo",173.97,10.7835,0.1801,3.9895
+needle,"xoshiro, 4",1.36,1.2884,23.0368,33.3913
+needle,"SIMD -O3, 4",0.14,0.186,223.7857,231.2963

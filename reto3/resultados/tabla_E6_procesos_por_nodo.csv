@@ -1,0 +1,7 @@
+algoritmo,nucleo,P4_1xnodo_s,P8_2xnodo_s,hibrido_4x2_s,ganancia_P8_pct,ganancia_hibrido_pct
+dart,xoshiro (mpi_reduce),3.3522,3.3667,3.3654,-0.4315,-0.3908
+dart,SIMD (mpi_simd -O3),1.0706,1.0429,,2.6596,
+dart,libro (mpi_rand),3.5093,2.6327,,33.2946,
+needle,xoshiro (mpi_reduce),5.1504,5.2066,5.2059,-1.0784,-1.0666
+needle,SIMD (mpi_simd -O3),1.8427,1.725,,6.8228,
+needle,libro (mpi_rand),4.4653,3.1731,,40.7231,

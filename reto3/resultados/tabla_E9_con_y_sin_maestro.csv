@@ -1,0 +1,9 @@
+algoritmo,variante,con_maestro,media,mediana,desv,reps,calc_max,calc_min,steal_max
+dart,mpi_reduce,False,4.52173,4.46002,0.12509,5,4.51936,4.46108,0.88
+dart,mpi_reduce,True,4.5902,4.46925,0.27236,5,4.58995,4.47396,4.34
+dart,mpi_simd,False,1.42189,1.422,0.00416,5,1.42121,1.41606,0.17
+dart,mpi_simd,True,1.42318,1.42308,0.00093,5,1.42279,1.41693,0.0
+needle,mpi_reduce,False,6.86867,6.84458,0.05161,5,6.86804,6.84672,12.9
+needle,mpi_reduce,True,7.1445,6.8685,0.61951,5,7.14439,6.94326,6.55
+needle,mpi_simd,False,2.45306,2.44997,0.0058,5,2.45249,2.44604,0.0
+needle,mpi_simd,True,2.45452,2.45406,0.00198,5,2.45429,2.44698,0.13

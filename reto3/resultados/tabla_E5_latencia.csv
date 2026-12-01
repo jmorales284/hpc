@@ -1,0 +1,7 @@
+,,reduce_us,reduce_us,sendrecv_us,sendrecv_us,allreduce_us,allreduce_us,barrier_us,barrier_us
+,,mean,std,mean,std,mean,std,mean,std
+etiqueta,procesos,,,,,,,,
+1_por_nodo,2,69.0,9.14,192.85,30.45,199.95,32.67,54.13,12.7
+1_por_nodo,3,181.8,14.3,53.79,19.98,298.03,64.62,350.25,159.99
+1_por_nodo,4,354.35,22.0,274.32,12.03,306.59,20.2,193.3,28.79
+2_por_nodo,8,331.06,23.57,427.73,40.72,459.76,46.26,223.75,20.94

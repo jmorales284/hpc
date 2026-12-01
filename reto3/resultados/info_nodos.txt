@@ -1,0 +1,52 @@
+== MPI-Master
+CPU(s):                                  2
+Model name:                              Intel(R) Xeon(R) Platinum 8175M CPU @ 2.50GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      1
+L1d cache:                               32 KiB (1 instance)
+L2 cache:                                1 MiB (1 instance)
+L3 cache:                                33 MiB (1 instance)
+avx2 avx512f 
+RAM: 909 MiB
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+mpirun (Open MPI) 4.1.6
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+== MPI-Worker-1
+CPU(s):                                  2
+Model name:                              Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      1
+L1d cache:                               32 KiB (1 instance)
+L2 cache:                                1 MiB (1 instance)
+L3 cache:                                35.8 MiB (1 instance)
+avx2 avx512f 
+RAM: 909 MiB
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+mpirun (Open MPI) 4.1.6
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+== MPI-Worker-2
+CPU(s):                                  2
+Model name:                              Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      1
+L1d cache:                               32 KiB (1 instance)
+L2 cache:                                1 MiB (1 instance)
+L3 cache:                                35.8 MiB (1 instance)
+avx2 avx512f 
+RAM: 909 MiB
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+mpirun (Open MPI) 4.1.6
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+== MPI-Worker-3
+CPU(s):                                  2
+Model name:                              Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      1
+L1d cache:                               32 KiB (1 instance)
+L2 cache:                                1 MiB (1 instance)
+L3 cache:                                35.8 MiB (1 instance)
+avx2 avx512f 
+RAM: 909 MiB
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+mpirun (Open MPI) 4.1.6
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
