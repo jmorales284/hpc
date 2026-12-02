@@ -1,0 +1,13 @@
+# Binarios compilados (se generan con los scripts compilar*.sh)
+matmul_*
+!matmul_*.c
+pi_mc_*
+!pi_mc.c
+pi_mpi
+pi_mpi_*
+!pi_mpi.c
+*.o
+*.out
+gmon.out
+massif*.out
+__pycache__/
